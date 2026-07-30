@@ -4,7 +4,7 @@ Analysis of ~5,000 warehouse movements across 6 sites: discrepancy drivers, supp
 anomalies, phantom-stock detection, and data quality. Written answers in
 [BUSINESS_ANSWERS.md](BUSINESS_ANSWERS.md).
 
-**Live dashboard:** `<paste deployed URL here>`
+**Live dashboard:** https://ngxz7wddxykcdz47xv9xx7.streamlit.app
 
 ## Run locally
 
